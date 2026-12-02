@@ -1,0 +1,28 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const title = 'About Us | Gutter Installation Woodbridge VA';
+const description = 'Learn about our local Woodbridge gutter team. We focus on proper sizing, quality installation, and clear communication.';
+const phone = '(703) 555-0189';
+const phoneLink = 'tel:+17035550189';
+---
+<BaseLayout title={title} description={description}>
+  <section class="page-hero"><div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <span>About</span></nav>
+    <h1>About Gutter Installation Woodbridge VA</h1>
+    <p>Local gutter work built on proper drainage design and careful installation.</p>
+  </div></section>
+  <section class="section"><div class="container" style="max-width:800px;">
+    <p>Gutter Installation Woodbridge VA helps homeowners protect their foundations and fascia with properly sized gutter systems, repairs, and guards. We serve Woodbridge, Springfield, Lake Ridge, and surrounding Virginia communities.</p>
+    <p>Our approach is straightforward: measure carefully, recommend systems matched to the roof and rainfall, and install with correct pitch and solid attachments. Whether you need new seamless gutters or targeted repairs, we aim to make the process clear and respectful of your home.</p>
+    <h2>What Guides Our Work</h2>
+    <ul>
+      <li><strong>Right-sized systems</strong> — Capacity and downspout layout matched to the roof.</li>
+      <li><strong>Solid installation</strong> — Proper pitch, hangers, and discharge routing.</li>
+      <li><strong>Clear communication</strong> — You understand the options and cost upfront.</li>
+      <li><strong>Local focus</strong> — We serve Woodbridge and nearby Virginia communities.</li>
+    </ul>
+    <h2>Service Area</h2>
+    <p>We serve Woodbridge, Springfield, Lake Ridge, Dale City, Lorton, Occoquan, Manassas, Burke, and nearby communities. If you are unsure whether we cover your address, <a href="/contact/">contact us</a>.</p>
+    <p><a href={phoneLink} class="btn btn-primary">Call {phone}</a> <a href="/contact/" class="btn btn-outline" style="margin-left:0.75rem;">Send a Message</a></p>
+  </div></section>
+</BaseLayout>

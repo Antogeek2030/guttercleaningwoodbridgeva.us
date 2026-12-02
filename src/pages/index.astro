@@ -1,0 +1,72 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { services } from '../data/services';
+const title = 'Gutter Installation Woodbridge VA | Seamless Gutters & Guards';
+const description = 'Professional gutter installation in Woodbridge, VA. Seamless systems, replacement, guards, and repair. Call for a free estimate.';
+const featured = services.slice(0, 6);
+const phone = '(703) 555-0189';
+const phoneLink = 'tel:+17035550189';
+---
+<BaseLayout title={title} description={description}>
+  <section class="hero">
+    <div class="container">
+      <h1>Gutter Installation in Woodbridge, VA</h1>
+      <p>Seamless gutters, replacements, guards, and repairs that protect your foundation and fascia. Serving Woodbridge, Springfield, Lake Ridge, and nearby communities.</p>
+      <div class="hero-actions">
+        <a href={phoneLink} class="btn btn-primary">Call {phone}</a>
+        <a href="/contact/" class="btn btn-outline">Request Estimate</a>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Gutter Services</h2>
+      <p class="section-subtitle">Installation, repair, guards, and maintenance for residential gutters.</p>
+      <div class="card-grid">
+        {featured.map((s) => (
+          <article class="card">
+            <h3><a href={`/services/${s.slug}/`}>{s.title}</a></h3>
+            <p>{s.shortDesc}</p>
+            <a href={`/services/${s.slug}/`} class="btn btn-outline" style="padding:0.5rem 1rem;font-size:0.9rem;">Learn more</a>
+          </article>
+        ))}
+      </div>
+      <p class="text-center" style="margin-top:2rem;"><a href="/services/" class="btn btn-primary">View All Services</a></p>
+    </div>
+  </section>
+  <section class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Why Homeowners Call Us</h2>
+      <p class="section-subtitle">Straightforward gutter work focused on proper drainage and lasting installations.</p>
+      <div class="trust-grid">
+        <div class="trust-item"><div class="icon" aria-hidden="true">📏</div><h3>Proper Sizing</h3><p>Gutters and downspouts matched to your roof area and local rainfall.</p></div>
+        <div class="trust-item"><div class="icon" aria-hidden="true">🏠</div><h3>Local Service</h3><p>Serving Woodbridge, Springfield, and nearby Virginia communities.</p></div>
+        <div class="trust-item"><div class="icon" aria-hidden="true">🔧</div><h3>Quality Installation</h3><p>Correct pitch, solid hangers, and clean discharge routing.</p></div>
+        <div class="trust-item"><div class="icon" aria-hidden="true">📋</div><h3>Clear Estimates</h3><p>Written pricing explained upfront so you know what to expect.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">What Customers Say</h2>
+      <p class="section-subtitle">Feedback from homeowners we have helped with gutter projects.</p>
+      <div class="review-grid">
+        <div class="review-card"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“New seamless gutters look clean and finally drain without overflowing. Professional crew and fair price.”</blockquote><cite>— Homeowner in Woodbridge</cite></div>
+        <div class="review-card"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Guards have cut our cleaning way down. Installation was neat and they explained what to expect.”</blockquote><cite>— Resident in Springfield</cite></div>
+        <div class="review-card"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>“Fixed sagging sections and added downspouts. No more water pooling near the foundation.”</blockquote><cite>— Customer in Lake Ridge</cite></div>
+      </div>
+    </div>
+  </section>
+  <section class="section section-alt">
+    <div class="container">
+      <div class="cta-banner">
+        <h2>Need New Gutters or Repairs?</h2>
+        <p>Call for an estimate or send a message describing your project. We will help you take the next step.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;">
+          <a href={phoneLink} class="btn btn-primary" style="background:white;color:var(--color-secondary);">Call {phone}</a>
+          <a href="/contact/" class="btn btn-outline" style="border-color:white;color:white;">Contact Form</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
